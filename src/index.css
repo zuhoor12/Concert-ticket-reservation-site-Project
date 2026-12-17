@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: rgb(13, 23, 39);
+  --color-secondary: rgb(32, 47, 73);
+  --color-green: rgb(32, 201, 151);
+  --color-yellow: rgb(245, 166, 35);
+  --color-red: rgb(240, 93, 108);
+  --color-withoutHover : rgb(113, 134, 164);
+  --color-hover : rgb(189, 201, 217);
+}
